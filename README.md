@@ -246,6 +246,28 @@ AI-generated changes were not treated as automatically correct. The implementati
 - A MongoDB database connection and environment configuration are required to run the backend.
 - The frontend development setup uses a local API proxy.
 
+
+## Application Screenshots
+
+### Login
+![DevTrack Login](screenshots/01-login.png)
+
+### Projects Dashboard
+![Projects Dashboard](screenshots/02-projects-dashboard.png)
+
+### Project Workspace
+![Project Workspace](screenshots/03-project-workspace.png)
+
+### Task Editing
+![Task Editing](screenshots/04-task-edit.png)
+
+### Bug Editing
+![Bug Editing](screenshots/05-bug-edit.png)
+
+### Task & Bug Editing
+![Task & Bug Editing](screenshots/06-task-and-bug-edit.png)
+
+
 ## Repository
 
 GitHub: https://github.com/Harsha-Movva/devtrack
